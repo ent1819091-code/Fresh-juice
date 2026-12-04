@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FRESH JUICE BAR in Thirunelvely, Jaffna — fresh fruit juices, smoothies and refreshing drinks.">
+  <title>FRESH JUICE BAR | Thirunelvely, Jaffna</title>
+  <style>
+    :root{--green:#176b45;--lime:#c9ed75;--orange:#ff9c42;--cream:#fffaf0;--ink:#18352a}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;font-family:Arial,"Noto Sans Tamil",sans-serif;color:var(--ink);background:var(--cream);line-height:1.6}
+    a{text-decoration:none;color:inherit}.wrap{width:min(1120px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:10;background:#fffaf0ee;backdrop-filter:blur(10px);border-bottom:1px solid #e9eadc}
+    nav{height:74px;display:flex;align-items:center;justify-content:space-between}
+    .brand{font-size:1.35rem;font-weight:900;color:var(--green);letter-spacing:-.5px}.brand span{color:var(--orange)}
+    .links{display:flex;gap:26px;font-weight:700;font-size:.94rem}.links a:hover{color:#e57c25}
+    .btn{display:inline-block;background:var(--green);color:white;padding:13px 22px;border-radius:999px;font-weight:800;border:0;cursor:pointer}
+    .btn:hover{background:#0e5032}.btn.light{background:white;color:var(--green)}
+    .hero{padding:76px 0 68px;background:radial-gradient(circle at 80% 20%,#ffe4a9 0 12%,transparent 13%),linear-gradient(120deg,#e7f5c8,#fff2d8)}
+    .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:40px}
+    .eyebrow{display:inline-block;background:#ffffffa8;color:var(--green);padding:7px 13px;border-radius:30px;font-weight:800;font-size:.85rem}
+    h1{font-size:clamp(2.8rem,6vw,5.3rem);line-height:1.02;letter-spacing:-3px;margin:18px 0;color:var(--green)}
+    h1 em{font-style:normal;color:#ee852e}.hero p{font-size:1.12rem;max-width:520px;color:#476353;margin-bottom:28px}
+    .fruit-art{min-height:360px;display:grid;place-items:center;position:relative}
+    .juice-cup{width:235px;height:285px;border-radius:28px 28px 65px 65px;background:linear-gradient(160deg,#ffcf62,#f47d2e);border:8px solid #ffffffb8;box-shadow:0 28px 55px #875d2a30;transform:rotate(-7deg);position:relative;display:grid;place-items:center;font-size:7rem}
+    .juice-cup:before{content:"";position:absolute;top:-45px;left:48%;width:14px;height:100px;border-radius:12px;background:#f7fff0;transform:rotate(12deg);border:3px solid #c9d8ad}
+    .fruit{position:absolute;font-size:4.3rem;filter:drop-shadow(0 8px 7px #6542 2);animation:float 4s ease-in-out infinite}
+    .f1{left:7%;top:13%}.f2{right:7%;top:20%;animation-delay:.8s}.f3{left:12%;bottom:8%;animation-delay:1.4s}.f4{right:5%;bottom:5%;animation-delay:.4s}
+    @keyframes float{50%{transform:translateY(-13px) rotate(8deg)}}
+    section{padding:76px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 38px}
+    .section-head small{color:#e57c25;font-weight:900;text-transform:uppercase;letter-spacing:2px}
+    h2{font-size:clamp(2rem,4vw,3rem);line-height:1.15;color:var(--green);margin:9px 0 12px}
+    .section-head p{color:#64766a;margin:0}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .card{background:white;border:1px solid #edf0e4;border-radius:24px;padding:24px;box-shadow:0 12px 30px #315c3010;transition:.2s}
+    .card:hover{transform:translateY(-5px);box-shadow:0 18px 35px #315c3020}
+    .drink-icon{height:130px;border-radius:18px;background:linear-gradient(135deg,#fff0cf,#f4f8d9);display:grid;place-items:center;font-size:4.5rem}
+    .card h3{margin:17px 0 3px;color:var(--green);font-size:1.25rem}.card p{margin:0;color:#718076;font-size:.94rem}
+    .price{font-weight:900;color:#e77f2a;font-size:1.15rem;margin-top:13px}
+    .about{background:#eff6df}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}
+    .about-art{min-height:310px;border-radius:30px;background:linear-gradient(145deg,#d4ed9e,#ffdf9c);display:grid;place-items:center;font-size:9rem}
+    .ticks{padding:0;list-style:none}.ticks li{margin:12px 0;font-weight:700}.ticks li:before{content:"✓";color:#e77f2a;font-weight:900;margin-right:10px}
+    .banner{background:var(--green);color:white;text-align:center;border-radius:30px;padding:48px 25px}
+    .banner h2{color:white}.banner p{color:#e0f0df}.banner .btn{background:var(--lime);color:var(--green)}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+    .contact-card{background:white;padding:28px;border-radius:22px;border:1px solid #edf0e4}
+    .contact-card h3{color:var(--green);margin-top:0}.contact-card p{color:#66776b}
+    footer{background:#123f2b;color:#dcebdd;padding:25px 0;text-align:center;font-size:.9rem}
+    .menu-toggle{display:none;background:none;border:0;font-size:1.7rem;color:var(--green)}
+    @media(max-width:760px){.links{display:none;position:absolute;top:74px;left:0;right:0;background:var(--cream);padding:20px 5%;flex-direction:column;gap:15px;border-bottom:1px solid #e9eadc}.links.open{display:flex}.menu-toggle{display:block}.nav-cta{display:none}.hero{padding:52px 0}.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.fruit-art{min-height:310px}.juice-cup{transform:scale(.88) rotate(-7deg)}.cards{grid-template-columns:1fr}.card{display:grid;grid-template-columns:105px 1fr;column-gap:16px;align-items:center}.drink-icon{height:105px;grid-row:span 3;font-size:3.4rem}.card h3{margin:0}.price{margin-top:5px}section{padding:58px 0}h1{letter-spacing:-1.5px}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="#home">FRESH <span>JUICE BAR</span> 🍊</a>
+      <button class="menu-toggle" aria-label="Open menu" onclick="document.querySelector('.links').classList.toggle('open')">☰</button>
+      <div class="links">
+        <a href="#home">முகப்பு</a><a href="#menu">எங்கள் Menu</a><a href="#about">எங்களைப் பற்றி</a><a href="#contact">தொடர்பு</a>
+      </div>
+      <a class="btn nav-cta" href="#contact">Order / Contact</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">🍃 Fresh • Natural • Delicious</span>
+        <h1>Freshness in<br>every <em>sip!</em></h1>
+        <p>ஒவ்வொரு பழத்திலும் இயற்கையின் சுவை! புதிய பழங்களால் தயாரிக்கப்படும் ஜூஸ், ஸ்மூத்தி மற்றும் குளிர்ச்சியான பானங்களை மகிழ்ச்சியுடன் ருசியுங்கள்.</p>
+        <a class="btn" href="#menu">Explore Our Menu →</a>
+      </div>
+      <div class="fruit-art" aria-label="Illustration of a fresh juice">
+        <span class="fruit f1">🍊</span><span class="fruit f2">🍓</span>
+        <div class="juice-cup">🥭</div>
+        <span class="fruit f3">🍋</span><span class="fruit f4">🍍</span>
+      </div>
+    </div>
+  </section>
+  <section id="menu">
+    <div class="wrap">
+      <div class="section-head"><small>Our favourites</small><h2>Our Fresh Menu</h2><p>உங்களுக்குப் பிடித்த சுவையைத் தேர்ந்தெடுங்கள். கீழே உள்ள விலைகள் மாதிரி விலைகள் — உங்கள் உண்மையான விலைகளால் மாற்றவும்.</p></div>
+      <div class="cards">
+        <article class="card"><div class="drink-icon">🍊</div><h3>Orange Juice</h3><p>Freshly squeezed orange</p><div class="price">LKR 450</div></article>
+        <article class="card"><div class="drink-icon">🍉</div><h3>Watermelon Juice</h3><p>Cool and naturally sweet</p><div class="price">LKR 400</div></article>
+        <article class="card"><div class="drink-icon">🥭</div><h3>Mango Juice</h3><p>Rich tropical mango flavour</p><div class="price">LKR 500</div></article>
+        <article class="card"><div class="drink-icon">🍍</div><h3>Pineapple Juice</h3><p>Tangy, sweet and refreshing</p><div class="price">LKR 450</div></article>
+        <article class="card"><div class="drink-icon">🍌</div><h3>Banana Smoothie</h3><p>Creamy banana goodness</p><div class="price">LKR 550</div></article>
+        <article class="card"><div class="drink-icon">🍓</div><h3>Berry Mix</h3><p>A delicious fruity blend</p><div class="price">LKR 600</div></article>
+      </div>
+    </div>
+  </section>
+  <section class="about" id="about">
+    <div class="wrap about-grid">
+      <div class="about-art">🍹🍍🍓</div>
+      <div><small style="color:#e57c25;font-weight:900;letter-spacing:2px">WHY FRESH SIP?</small><h2>Good fruits.<br>Good mood.</h2>
+        <p>சுவையிலும் தரத்திலும் சிறந்த அனுபவத்தை வழங்குவதே எங்கள் நோக்கம். ஒவ்வொரு பானமும் அன்புடனும் கவனத்துடனும் தயாரிக்கப்படுகிறது.</p>
+        <ul class="ticks"><li>Fresh fruit ingredients</li><li>Made fresh when you order</li><li>Refreshing flavours for everyone</li></ul>
+      </div>
+    </div>
+  </section>
+  <section>
+    <div class="wrap"><div class="banner"><h2>Ready for a fresh moment?</h2><p>உங்கள் நாளை ஒரு சுவையான ஜூஸுடன் தொடங்குங்கள்!</p><a class="btn" href="#contact">Visit Us Today</a></div></div>
+  </section>
+  <section id="contact">
+    <div class="wrap">
+      <div class="section-head"><small>Come say hello</small><h2>Visit Our Juice Bar</h2><p>யாழ்ப்பாணம் திருநெல்வேலியில் எங்களைச் சந்தியுங்கள் அல்லது WhatsApp மூலம் தொடர்புகொள்ளுங்கள்.</p></div>
+      <div class="contact-grid">
+        <div class="contact-card"><h3>📍 Find Us</h3><p><strong>Address:</strong> AAdiyapaatham Road, Thirunelvely, Jaffna 40000, Sri Lanka</p><p><strong>Opening hours:</strong> Please contact us for opening hours</p></div>
+        <div class="contact-card"><h3>📞 Get in Touch</h3><p><strong>Phone:</strong> <a href="tel:+94750833791">075 083 3791</a></p><p><strong>Email:</strong> Contact us by phone or WhatsApp</p><a class="btn" href="https://wa.me/94750833791?text=Hello%20FRESH%20JUICE%20BAR%2C%20I%20would%20like%20to%20place%20an%20order.">Order on WhatsApp</a></div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> FRESH JUICE BAR. Made with 🍊 and love.</div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();document.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>document.querySelector('.links').classList.remove('open')));</script>
+</body>
+</html>
